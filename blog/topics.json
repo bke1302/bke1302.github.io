@@ -113,7 +113,8 @@
     "angle": "תזכורות לבדיקות תקופתיות, החזרת מטופלים שלא הגיעו שנה ומענה לפניות אחרי שעות",
     "niche": "מרפאות שיניים",
     "cta_page": "/demo.html",
-    "status": "pending"
+    "status": "published",
+    "published": "2026-12-08"
   },
   {
     "slug": "ai-for-hair-salons",
