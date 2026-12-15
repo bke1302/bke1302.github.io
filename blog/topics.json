@@ -140,7 +140,8 @@
     "angle": "מענה על \"איפה ההזמנה שלי\", החזרות ושאלות מוצר אוטומטית, והעברה לנציג רק כשצריך",
     "niche": "חנויות אונליין",
     "cta_page": "",
-    "status": "pending"
+    "status": "published",
+    "published": "2026-12-15"
   },
   {
     "slug": "automate-invoices-israel",
