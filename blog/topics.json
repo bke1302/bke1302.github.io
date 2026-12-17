@@ -149,7 +149,8 @@
     "angle": "חיבור בין תשלום, הפקת חשבונית בחשבונית ירוקה / iCount / מורנינג ושליחה ללקוח בלי הקלדה",
     "niche": "עצמאים",
     "cta_page": "",
-    "status": "pending"
+    "status": "published",
+    "published": "2026-12-17"
   },
   {
     "slug": "email-management-ai",
