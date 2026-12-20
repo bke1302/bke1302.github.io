@@ -158,7 +158,8 @@
     "angle": "מיון אוטומטי של תיבת הדואר, טיוטות תשובה ותזכורות למה שלא נענה, לבעל עסק שטובע במיילים",
     "niche": "כללי",
     "cta_page": "",
-    "status": "pending"
+    "status": "published",
+    "published": "2026-12-20"
   },
   {
     "slug": "first-ai-automation-small-business",
