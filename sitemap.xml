@@ -98,9 +98,15 @@
   </url>
   <url>
     <loc>https://flowopsai.co.il/blog/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://flowopsai.co.il/blog/meta-ads-leads-not-converting.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://flowopsai.co.il/blog/missed-calls-whatsapp-followup.html</loc>
